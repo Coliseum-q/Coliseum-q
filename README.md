@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">Building fast, keeping it clean</h1>
 
-<!--
-**Coliseum-q/Coliseum-q** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+<p align="center">
+  <i>Full-stack developer · AI/ML tooling · Bots, extensions & web apps</i>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br />
+
+<p align="center">
+  <img src="banner.gif" width="500" alt="banner" />
+</p>
+
+---
+
+### stack
+* **frontend:** TypeScript, React, Vite, HTML/SCSS
+* **backend:** Node.js, Python (aiogram, telethon), PostgreSQL, SQLite
+* **tools:** Docker, Linux, Git, Local LLMs (Ollama)
