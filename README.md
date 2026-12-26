@@ -1,18 +1,5 @@
+![Uploading Coliseum-GitHub.gif…]()
 <h1 align="center">Building fast, keeping it clean</h1>
-
----
-
-<p align="center">
-  <i>Full-stack developer · AI/ML tooling · Bots, extensions & web apps</i>
-</p>
-
-<br />
-
-<p align="center">
-  <img src="banner.gif" width="500" alt="banner" />
-</p>
-
----
 
 ### stack
 * **frontend:** TypeScript, React, Vite, HTML/SCSS
